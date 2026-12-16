@@ -20,6 +20,10 @@ Blade Echo 是一款使用 Godot 4 制作的 2D 火柴人刀剑对练原型，�
 
 霜隙通常保持收刀姿势，每次拔刀前会出现鞘口闪光，并伴随金属轻响。三套招式按固定顺序循环。
 
+[![居合对战演示：连续弹反「骤雪」的前三刀，打崩霜隙的架势后反击两次](docs/iaido.gif)](docs/iaido.mp4)
+
+**「骤雪」实机演示** · 连续三次精准弹反，打断五连斩后反击两次。 [观看有声版（MP4，4 秒）](docs/iaido.mp4)
+
 | 招式 | 攻击方式 |
 | --- | --- |
 | 一闪 | 蓄势后单次拔刀 |
@@ -76,3 +80,4 @@ GitHub 源码包不含 Godot。分享 Windows 便携版时，请把含有 `build
 | `impact_audio.gd` | 合成碰撞音效 |
 | `Play.cmd` | Windows 启动脚本 |
 | `docs/screenshots/` | 实机截图 |
+| `docs/iaido.gif` · `docs/iaido.mp4` | 居合对战演示与有声视频 |
